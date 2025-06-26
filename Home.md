@@ -12,15 +12,15 @@
 - set Reference System, select Colonies and Colony Candidates and finally sort by Distance to quickly check **where to colonise from**
 - **Add Neighbours** (EDSM) command - fetch all systems within 15 Ly of selected origin system that are missing in Colonization Candidates list (ie. not visited recently)
 - manually add/remove colonization candidates to/from Colonies list (**Add System To Scan** command)
+- **Current Goals** and long-term **Objectives** for colonies
+- Ignored column, Toggle Ignored command and Incl. Ignored filter for colonies
+- double-clicking in Distance column of Colonies window automatically puts the system on top of the list and sorts the list ascendingly
+- double-clicking in Factions column of Colonies window shows both abbreviated and full faction names
 
 #### System map pictures
 - capture and store **system map pictures** for your colonies or other systems
 - open the System Picture window by double-clicking in Pic. column in Colonies window (or use System Picture quick menu command)
 - use Windows Snipping Tool (Win key +Shift + S) to quickly capture the system map and then paste the image in System Picture window (Ctrl + V or quick menu command)
-- **Current Goals** and long-term **Objectives** for colonies
-- Ignored column, Toggle Ignored command and Incl. Ignored filter for colonies
-- double-clicking in Distance column of Colonies window automatically puts the system on top of the list and sorts the list ascendingly
-- double-clicking in Factions column of Colonies window shows both abbreviated and full faction names
 
 #### System and station information/statistics
 - ****System Info**** window with system picture, system scan data, system statistics, constructions and active markets
