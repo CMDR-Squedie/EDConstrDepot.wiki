@@ -2,14 +2,15 @@
 
 ![image](https://github.com/user-attachments/assets/53a54084-6825-4d02-ac36-fdbbad92be81)
 
-- colony list includes Architect, alternative system name, last visit, population, factions, security, comments (eg. target expansion systems)
 - automatic list of claimed colonies
+- **Colony list** includes Architect, alternative system name, last visit, population, factions, security, comments (eg. target expansion systems)
 - for systems claimed pre-Update 3 (no info in player log), select Other systems and enter Architect name to add to your colonies
 - list of **colony candidates** and **colonisation targets**
 - promote colony candidate to colonisation target with **Add To Targets** menu command
 - set **Reference System** (with command or by double-clicking in Dist. column) to **measure distances** to other systems
 - set Reference System, select Colonies and Colony Candidates and finally sort by Distance to quickly check **where to colonise from**
-- double click system name to automatically filter Manage Markets window
+- **Add Neighbours** (EDSM) command - fetch all systems within 15 Ly of selected origin system that are missing in Colonization Candidates list (ie. not visited recently)
+- manually add/remove colonization candidates to/from Colonies list (**Add System To Scan** command)
 
 - capture and store **system map pictures** for your colonies or other systems
 - open the System Picture window by double-clicking in Pic. column in Colonies window (or use System Picture quick menu command)
@@ -19,7 +20,7 @@
 - double-clicking in Distance column of Colonies window automatically puts the system on top of the list and sorts the list ascendingly
 - double-clicking in Factions column of Colonies window shows both abbreviated and full faction names
 
-- system information and station statistics:
+- system information and station statistics
 - ****System Info**** window with system picture, system scan data, system statistics, constructions and active markets
 - ****system statistics**** include separate figures for current, in-progress and planned constructions
 - ****construction points**** includes current and simulated figures, with T2/T3 port penalties applied
@@ -31,8 +32,6 @@
 - add missing constructions (for construction finished pre-Update 2 or otherwise missing from journal) - use Quick Add Orbital/Surface construction commands for selected body to skip entering exact data
 - add ****planned constructions****
 - manually link constructions to markets (construction sites and final stations are different markets and are not linked in player journal)
-- ****Add Neighbours**** (EDSM) command - fetch all systems within 15 Ly of selected origin system that are missing in Colonization Candidates list (ie. not visited recently)
-manually add/remove colonization candidates to/from Colonies list (Add System To Scan command)
 
 ## Delivery Times
 
