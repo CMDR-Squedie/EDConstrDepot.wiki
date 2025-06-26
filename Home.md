@@ -27,9 +27,9 @@
 - system scan is based on player journal FSS Scan or Nav Beacon scan and can be suplemented or replaced with EDSM scan if needed
 - for system claimed pre-Update 2, visit the system and scan the Nav Beacon (preferable method), or use EDSM scan button
 - ****Station Info**** window with body assignment, construction type, construction statistics, economy influence etc.
-- Set Type quick menu command to quickly set/change construction types based on estimated haul
-- Add Construction quick menu command in System Info window
-- add missing constructions (for construction finished pre-Update 2 or otherwise missing from journal) - use Quick Add Orbital/Surface construction commands for selected body to skip entering exact data
+- Set Type quick menu command to quickly **set/change construction types** based on estimated haul
+- **Add Construction** quick menu command in System Info window
+- add missing constructions (for construction finished pre-Update 2 or otherwise missing from journal) - use **Quick Add** Orbital/Surface construction commands for selected body to skip entering exact data
 - add ****planned constructions****
 - manually link constructions to markets (construction sites and final stations are different markets and are not linked in player journal)
 
