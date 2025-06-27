@@ -3,9 +3,9 @@
 ![image](https://github.com/user-attachments/assets/53a54084-6825-4d02-ac36-fdbbad92be81)
 
 #### Manage Colonies window
-- automatic list of claimed colonies
-- **Colony list** includes Architect, alternative system name, last visit, population, factions, security, comments (eg. target expansion systems)
-- for systems claimed pre-Update 3 (no info in player log), select Other systems and enter Architect name to add to your colonies
+- automatic list of claimed colonies 
+- _for systems claimed pre-Update 3 (no info in player log), select Other systems and enter Architect name to add to your colonies_
+- **Colonies** list includes Architect, alternative system name, last visit, population, factions, security, comments (eg. target expansion systems)
 - list of **colony candidates** and **colonisation targets**
 - promote colony candidate to colonisation target with **Add To Targets** menu command
 - set **Reference System** (with command or by double-clicking in Dist. column) to **measure distances** to other systems
