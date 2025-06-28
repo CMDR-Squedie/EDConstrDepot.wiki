@@ -63,6 +63,17 @@ These options are either not available in menus or not active by default, but ma
 - **Reset Dock Times** command in **Deliveries** submenu starts a new estimate with just the most recent time included (automatically restored to all data when the app is restarted)
 - **Delivery History** command shows up to last 6 runs info with source markets
 
+## Market Indicators and Market Selection
+
+Indicators:
+-  □/■ - commodity available at current (or recent) market; partial/full supply*
+-  ○/● - commodity available at best market (auto-selected, see below); partial/full supply*
+-  △/▲ - commodity available at secondary market (user or auto-selected); partial/full supply*
+-  ✓ - commodity in cargo, exact match with construction request
+-  (+) - commodity in cargo, hauling more than requested 
+
+(*) Full supply is either full ship capacity supply or full request supply, see Settings.
+
 ## Compare Markets and Market History
 ![market_compare3](https://github.com/user-attachments/assets/14dde0ae-e30e-40d9-a03a-b72a10f4902b)
 
