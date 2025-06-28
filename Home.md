@@ -74,6 +74,16 @@ Indicators:
 
 (*) Full supply is either full ship capacity supply or full request supply, see Settings.
 
+Market score for market auto-selection is generally based on how many requested commodities are available. 
+There are additional score modifiers:
+- bonus for market in current system
+- bonus for tiny quantity depot request (quickly clearing the request list is favoured)
+- bonus for favorite market
+- penalty for low stock (stock below request and capacity)
+- penalty for under capacity flight (total quantity)
+- bonus/penalty for distance from star
+- penalty for extra jumps there or back
+
 ## Compare Markets and Market History
 ![market_compare3](https://github.com/user-attachments/assets/14dde0ae-e30e-40d9-a03a-b72a10f4902b)
 
