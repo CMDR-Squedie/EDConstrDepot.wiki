@@ -1,16 +1,16 @@
 ## Hints
 
 These options are either not available in menus or not active by default, but may greatly improve your experience:
-- option to activate the app with Quick Menu/Apps key when in-game (no alt-tabbing needed)
+- option to directly activate the app with Quick Menu/Apps key when in-game (no alt-tabbing needed)
 - ShowDistance option (not active by default) - number of jumps there and back and exact distance in Ly to markets indicated in overlay window
-- Prioritize/select commodities: double click on requested quantity to keep the commodity at the top of the list
-- AutoAlphaBlend - option to automatically adapt shadow intensity to game background
+- Prioritize/select commodities: double-click on requested quantity in overlay window to keep the commodity at the top of the list and favor the markets that supply it
 - Delivery Time information - activated in Settings with ShowDelTime option, displays time left, average dock-to-dock time and most recent time
 - option to auto-create market history on station economy change (AutoSnapshots in Settings)
 - option to put Progress and Flights Left in the Title bar (instead of below the commodity list)
-- double-click system name in main window to copy system name to clipboard
-- double-click commodity in main window to search for this commodity
+- double-click system name in overlay window to copy system name to clipboard
+- double-click commodity in overlay window to search for this commodity
 - click-through option in Settings (app completely transparent to in-game clicks, Alt-Tab/Menu key to re-activate)
+- option to automatically adapt shadow intensity to game background (AutoAlphaBlend in Settings)
 
 ## Colonies
 
