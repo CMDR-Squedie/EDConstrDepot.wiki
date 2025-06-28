@@ -1,3 +1,6 @@
+
+![image](https://github.com/user-attachments/assets/56c3813f-cfe5-4e64-9a7e-64ed9fb7af77)
+
 ## Hints
 
 These options are either not available in menus or not active by default, but may greatly improve your experience:
