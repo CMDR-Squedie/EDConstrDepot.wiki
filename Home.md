@@ -11,7 +11,7 @@ These options are either not available in menus or not active by default, but ma
 - option to put Progress and Flights Left in the Title bar (instead of below the commodity list)
 - double-click system name in overlay window to copy system name to clipboard
 - double-click commodity in overlay window to search for this commodity (markets previously visited with the app running only)
-- click-through option in Settings (app completely transparent to in-game clicks, Alt-Tab/Menu key to re-activate)
+- option to make the app completely transparent to in-game clicks, Alt-Tab/Menu key to re-activate (ClickThrough in Settings)
 - option to automatically adapt shadow intensity to game background (AutoAlphaBlend in Settings)
 - option to auto-create market history on station economy change (AutoSnapshots in Settings)
 
