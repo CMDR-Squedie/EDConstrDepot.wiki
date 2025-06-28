@@ -72,6 +72,8 @@ Indicators:
 -  ✓ - commodity in cargo, exact match with construction request
 -  (+) - commodity in cargo, hauling more than requested 
 
+With ShowIndicators option set to 2, there are hollow markers only and red color indicates low supply.
+
 (*) Full supply is either full ship capacity supply or full request supply, see Settings.
 
 Market score for market auto-selection is generally based on how many requested commodities are available. 
