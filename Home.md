@@ -4,7 +4,7 @@
 ## Hints
 
 These options are either not available in menus or not active by default, but may greatly improve your experience:
-- option to **directly activate the app** with Quick Menu/Apps key when in-game, no alt-tabbing needed (ScanMenuKey in Settings)
+- option to **directly activate the app** with Quick Menu/Apps key when in-game, no alt-tabbing needed (ScanMenuKey in Settings); holding Ctrl key also opens System Info
 - number of **jumps there and back and exact distance** in Ly to markets indicated in overlay window (ShowDistance in Settings)
 - **prioritize/select commodities**: double-click on requested quantity in overlay window to keep the commodity at the top of the list and favor the markets that supply it
 - **delivery times** - displays time left, average dock-to-dock time and most recent time (ShowDelTime in Settings)
