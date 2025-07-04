@@ -63,7 +63,7 @@ Resources reserve (pristine/depleted etc.) in journals is only available for sel
 If the FSS/EDSM scan info shows otherwise, use Resource Reserve command for specific bodies to manually set the level. 
 If the whole system has pristine reserves, use Resource Reserve command for main star only._
 
-- **Economies** button in System info window to apply extra layer of information
+- **Economies** option in System info window to apply extra layer of information
 - **system-wide weak links** with separate figures for current, in-progress and planned stations
 - inherent **body economies** (including bonus)
 - **expected station economy** for ongoing and planned constructions
