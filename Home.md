@@ -43,6 +43,7 @@ These options are either not available in menus or not active by default, but ma
 #### System and station information/statistics
 - ****System Info**** window with system picture, system scan data, system statistics, constructions and active markets
 - ****system statistics**** include separate figures for current, in-progress and planned constructions
+- free **constructions slots** info and control (total only) - double-click on figures to change initial slots
 - ****construction points**** includes current and simulated figures, with T2/T3 port penalties applied
 - system scan is based on player journal FSS Scan or Nav Beacon scan and can be suplemented or replaced with EDSM scan if needed
 - for system claimed pre-Update 2, visit the system and scan the Nav Beacon (preferable method), or use EDSM scan button
@@ -52,6 +53,25 @@ These options are either not available in menus or not active by default, but ma
 - add missing constructions (for construction finished pre-Update 2 or otherwise missing from journal) - use **Quick Add** Orbital/Surface construction commands for selected body to skip entering exact data
 - add ****planned constructions****
 - manually link constructions to markets (construction sites and final stations are different markets and are not linked in player journal)
+
+#### System, body and station economies
+![image](https://github.com/user-attachments/assets/974a7f66-cbeb-4956-b072-de8b947a6e3b)
+
+_HINT: Perform FSS scans of your colonies (it reveals extra info vs Nav Beacon scan).
+Geological/biological signals info (although visible in system map after Nav Beacon scan), is only available in player journal after full FSS scan or close range planetary scan. Perform the full FSS scan to get signals, or use EDSM scan and Signals command to enter them manually.
+Resources reserve (pristine/depleted etc.) in journals is only available for selected bodies and may be inconsistent with the in-game map.
+If the FSS/EDSM scan info shows otherwise, use Resource Reserve command for specific bodies to manually set the level. 
+If the whole system has pristine reserves, use Resource Reserve command for main star only._
+
+- **Economies** button in System info window to apply extra layer of information
+- **system-wide weak links** with separate figures for current, in-progress and planned stations
+- inherent **body economies** (including bonus)
+- **expected station economy** for ongoing and planned constructions
+- **Build Order** (sequence) for stations, for T2/T3 big station CP penalties, strong link assessment, port-to-port links and planning
+-  station layouts for selection (no practical use at the moment) 
+- **Signals** and **Resource Reserve** commands to manually add biological/geological signals and resource level to system body
+- Set As Active command to set active construction depot from System Info window
+- **Construction Types** command in Constructions menu: browse data on all construction types and quickly add planned constructions to System Info window
 
 ## Delivery Times
 
