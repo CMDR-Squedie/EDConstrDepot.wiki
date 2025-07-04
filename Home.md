@@ -4,7 +4,6 @@
 ## Hints
 
 These options are either not available in menus or not active by default, but may greatly improve your experience:
-- **dark color** scheme (DarkMode in Settings)
 - option to **directly activate the app** with Quick Menu/Apps key when in-game, no alt-tabbing needed (ScanMenuKey in Settings); holding Ctrl key also opens System Info
 - number of **jumps there and back and exact distance** in Ly to markets indicated in overlay window (ShowDistance in Settings)
 - **prioritize/select commodities**: double-click on requested quantity in overlay window to keep the commodity at the top of the list and favor the markets that supply it
@@ -15,6 +14,7 @@ These options are either not available in menus or not active by default, but ma
 - option to make the app completely transparent to in-game clicks, Alt-Tab/Menu key to re-activate (ClickThrough in Settings)
 - option to automatically adapt shadow intensity to game background (AutoAlphaBlend in Settings)
 - option to auto-create market history on station economy change (AutoSnapshots in Settings)
+- **dark color** scheme is the default, change it to light mode with the DarkMode option in Settings
 
 ## Colonies
 
