@@ -23,9 +23,8 @@ key when in-game, no alt-tabbing needed (ScanMenuKey in Settings); holding Ctrl 
 ![image](https://github.com/user-attachments/assets/53a54084-6825-4d02-ac36-fdbbad92be81)
 
 #### Manage Colonies window
-- automatic list of claimed colonies 
 
-_HINT: For systems claimed pre-Update 3 (mid-April 2025) there is no colonization info in player logs. Select Other systems and enter Architect name to add to them to your colonies_
+_The list of claimed colonies is automatic based on journal files. For systems claimed pre-Update 3 (mid-April 2025) there is no colonization info in player logs. Select Other systems, find the system with Filters and enter Architect name to add to them to your colonies_
 
 - **Colonies** list includes Architect, alternative system name, last visit, population, factions, security, comments (eg. target expansion systems)
 - list of **colony candidates** and **colonisation targets**
@@ -47,6 +46,8 @@ _HINT: For systems claimed pre-Update 3 (mid-April 2025) there is no colonizatio
 #### System and station information/statistics
 
 _HINT: Perform FSS scans of your colonies (it reveals extra info vs Nav Beacon scan/EDSM scan)._
+
+_HINT: The app tries to match constructions with their station markets whenever possible. If it fails, use "Linked Station" field to select appropriate market/station for specific construction._
 
 - **System Info** window with system picture, system scan data, system statistics, constructions and active markets
 - **system statistics** include separate figures for current, in-progress and planned constructions
