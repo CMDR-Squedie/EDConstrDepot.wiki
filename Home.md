@@ -1,5 +1,5 @@
 
-![image](https://github.com/user-attachments/assets/56c3813f-cfe5-4e64-9a7e-64ed9fb7af77)
+![image](https://github.com/user-attachments/assets/25f10d93-ccad-499b-8e47-e6a07d63d84d)
 
 ## Hints
 
