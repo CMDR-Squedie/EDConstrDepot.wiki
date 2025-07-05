@@ -12,5 +12,15 @@ In Manage Markets window, you can:
  - select several constructions with CTRL key (or using check marks after selecting Alternative Select Mode) and choose Constructions -> Create Group command in quick menu (right mouse button)
  - select single construction and add it to current group with Constructions -> Group Add / Remove command in quick menu
 
+#### Fleet Carrier as Simulated Construction
+
+If you create purchase orders on your FC, you can treat FC as construction depot and track cargo sold as in normal Construction Depot.
+
+Visit your FC commodity market (if not yet available in Fleet Carriers menu), select your FC in Fleet carrier menu
+
  - simulate Fleet Carrier Purchase orders as construction depot; compare orders with construction needs
  - simulate Fleet Carrier Sell offers as available cargo
+
+#### Fleet Carrier as Stock
+
+#### Fleet Carrier as Market
