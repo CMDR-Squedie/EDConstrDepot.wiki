@@ -1,13 +1,13 @@
 ## Hauling with Fleet Carrier assist
 
 This app has been mainly designed to support hauling from markets and your own colonies, hence the market indicators and extensive market info.
-However, it does feature many options to support FC-assisted colonization, including construction grouping, purchase and sell orders from Fleet Carriers, and cargo tranfers.
+However, it does feature many options to support FC-assisted colonization, including construction grouping, purchase and sell orders from Fleet Carriers, and cargo transfers.
 
 #### Grouping constructions
 
 You can group constructions by holding CTRL key and selecting them one by one in Constructions menu.
 
-Alternatively, you can select **Active Constructions** command in Constructions menu.
+Alternatively, you can select **Active Constructions** command in Constructions menu (or open Manage Markets window and use filters of your choosing).
 In Manage Markets window, you can:
  - select several constructions with CTRL key (or using check marks after selecting Alternative Select Mode) and choose Constructions -> Create Group command in quick menu (right mouse button)
  - select single construction and add it to current group with Constructions -> Group Add / Remove command in quick menu
