@@ -26,7 +26,8 @@ Once you are done, switch FC to simulated construction depot mode (see below) an
 
 Once you created purchase orders on your FC, you can treat FC as construction depot and track cargo delivered (sold) as in normal Construction Depot.
 
-Visit your FC commodity market (if not yet available in Fleet Carriers menu), select your FC in Fleet carrier menu and choose **Use as Construction Depot** command
+Select your FC in Fleet Carriers menu and choose **Use as Construction Depot** command.
+Fetch materials from markets (eg. megaships) and sell them on FC commodity market.
 
 ## Using Fleet Carrier Transfers only
 
