@@ -1,8 +1,16 @@
 ## Hauling with Fleet Carrier assist
 
-This app has been designed to support hauling from markets and your own colonies mostly.
-However, it does feature many options to support construction grouping and hauling from Fleet Carriers
+This app has been mainly designed to support hauling from markets and your own colonies, hence the market indicators and extensive market info.
+However, it does feature many options to support FC-assisted colonization, including construction grouping and hauling from Fleet Carriers
+
+#### Grouping constructions
+
+You can group constructions by holding CTRL key and selecting them one by one in Constructions menu.
+
+Alternatively, you can select **Active Constructions** command in Construction menu.
+In Manage Markets window, you can:
+ - select several constructions with CTRL key (or using check marks after selecting Alternative Select Mode) and choose Constructions -> Create Group command in quick menu (right mouse button)
+ - select single construction and add it to current group with Constructions -> Group Add / Remove command in quick menu
 
  - simulate Fleet Carrier Purchase orders as construction depot; compare orders with construction needs
  - simulate Fleet Carrier Sell offers as available cargo
- - group several active constructions as one (useful for FC loading or multiple low quantity requests)
