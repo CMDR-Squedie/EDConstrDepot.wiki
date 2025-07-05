@@ -10,7 +10,7 @@ In Manage Markets window, you can:
  - select several constructions with CTRL key (or using check marks after selecting Alternative Select Mode) and choose Constructions -> Create Group command in quick menu (right mouse button)
  - select single construction and add it to current group with Constructions -> Group Add / Remove command in quick menu
 
-_HINT: You can add finished constructions to a group if you don't want to visit a new construction depot just yet, and you prefer to create an FC stock with 5% extra quantities._
+_HINT: You can add finished constructions of the same type to a group if you don't want to visit a new construction depot just yet (or construction is planned). You may prefer to create an FC stock with 5% extra quantities based on historical data._
 
 ## Creating Fleet Carrier Purchase/Buy Order
 
