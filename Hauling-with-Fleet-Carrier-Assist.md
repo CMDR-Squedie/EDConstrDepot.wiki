@@ -1,5 +1,5 @@
-This app has been mainly designed to support hauling from markets and your own colonies, hence the market indicators and extensive market info.
-However, it does feature many options to support FC-assisted colonization, including construction grouping, purchase and sell orders from Fleet Carriers, and cargo transfers.
+This app has been mainly designed to support hauling from markets and your own colonies, hence the market indicators, delivery times, market history and extensive market info.
+However, it does feature many options to support FC-assisted colonization, including construction grouping, purchase and sell orders from Fleet Carriers, and cargo transfers. The Fleet Carrier becomes a must if you venture far beyond the Bubble, or your system has planets more than 100kLs away from the main star.
 
 ## Grouping constructions
 
