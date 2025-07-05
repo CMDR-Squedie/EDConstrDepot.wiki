@@ -24,3 +24,6 @@ Visit your FC commodity market (if not yet available in Fleet Carriers menu), se
 #### Fleet Carrier as Stock
 
 #### Fleet Carrier as Market
+
+Full Fleet Carrier stock is available in Manage Markets window (double click in FC Economies column to open).
+To see current FC stocks directly in main overlay window and compare its stock with commodities requested, select Fleet Carriers -> Show Stock command.
