@@ -5,6 +5,8 @@ However, it does feature many options to support FC-assisted colonization, inclu
 
 #### Grouping constructions
 
+_HINT: You can add finished constructions to a group if you don't want to visit a new construction depot just yet, and you prefer to create an FC stock with 5% extra quantities._
+
 You can group constructions by holding CTRL key and selecting them one by one in Constructions menu.
 
 Alternatively, you can select **Active Constructions** command in Construction menu.
