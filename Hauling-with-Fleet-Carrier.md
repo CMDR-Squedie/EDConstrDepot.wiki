@@ -16,13 +16,19 @@ _HINT: You can add finished constructions to a group if you don't want to visit 
 
 #### Creating Fleet Carrier Purchase/Buy Order
 
-Compare with Purchase Order
+Buying/selling to FC is the quickest cargo transfer method.
+For best use of your FC in colonization:
+ - choose a construction or create a construction group
+ - select the fleet carrier and then select **Compare with Purchase Order** command 
+ - create Purchase Orders in your FC managment panel using quantities indicated in app's leftmost column
+
+Once you are done, switch FC to simulated construction depot mode (see below) and start hauling.
 
 #### Fleet Carrier as Simulated Construction
 
-Once you created purchase orders on your FC, you can treat FC as construction depot and track cargo sold as in normal Construction Depot.
+Once you created purchase orders on your FC, you can treat FC as construction depot and track cargo delivered (sold) as in normal Construction Depot.
 
-Visit your FC commodity market (if not yet available in Fleet Carriers menu), select your FC in Fleet carrier menu
+Visit your FC commodity market (if not yet available in Fleet Carriers menu), select your FC in Fleet carrier menu and choose **Use as Construction Depot** command
 
 #### Using Fleet Carrier Transfers only
 
