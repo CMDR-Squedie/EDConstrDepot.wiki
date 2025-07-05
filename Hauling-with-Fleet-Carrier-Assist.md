@@ -17,8 +17,8 @@ _HINT: You can add finished constructions of the same type to a group if you don
 Buying/selling to FC is the quickest cargo transfer method.
 For best use of your FC in colonization:
  - choose a construction or create a construction group
- - select the fleet carrier and then select **Compare with Purchase Order** command 
- - create Purchase Orders in your FC managment panel using quantities indicated in app's leftmost column
+ - select the fleet carrier in Fleet Carrier menu and then select **Compare with Purchase Order** command 
+ - create Purchase Orders in your FC management panel using quantities indicated in the app's leftmost column
 
 Once you are done, switch FC to simulated construction depot mode (see below) and start hauling.
 
@@ -31,15 +31,15 @@ Fetch materials from markets (eg. megaships) and sell them on FC commodity marke
 
 ## Using Fleet Carrier Transfers only
 
-Creating purchase orders and then switching the commodity market to "sell mode" is sometimes a tedious task.
+Creating purchase orders and then switching the commodity market to "sell" mode is sometimes a tedious task.
 
-Alternatively, you can list all FC cargo with sell offers (and keep it that way all the time), and use ship-to-FC cargo transfers to manage construction requests and cargo.
+Alternatively, you can list the cargo as sell offers and always keep the FC in "sell" mode, and then use ship-to-FC cargo transfers to manage construction requests and cargo.
 
 If you prefer this method:
  - choose a construction (or create a construction group) 
  - select the fleet carrier and then select **Fullfill Request with Stock** command 
- - haul construction materials to FC, make transfers and see construction request fulfilled after each run
- - once the request is complete, turn off FC features by either deselecting FC in menu or deselecting the Fullfill Request with Stock option
+ - haul missing construction materials to FC, make transfers and see construction request fulfilled after each run
+ - once the request is complete, turn off FC features by either deselecting FC in the menu or deselecting the Fullfill Request with Stock option and start hauling from your FC
 
 ## Fleet Carrier as Stock/Market
 
