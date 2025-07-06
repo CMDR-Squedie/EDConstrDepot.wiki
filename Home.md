@@ -52,15 +52,15 @@ Some advanced options can be customized in the **EDConstrDepot.ini** file.
 
 _HINT 1_
 
-Markets and Colonies lists have many "hidden" double-click options. Eg. double-clicking in a Body column opens up a System Info window, double-clicking market star system name automatically filters the list to show all stations in this system._
+Markets and Colonies lists have many "hidden" double-click options. Eg. double-clicking in a Body column opens up a System Info window, double-clicking market star system name automatically filters the list to show all stations in this system.
  
 _HINT 2_
 
-In current E:D game version, material list is available in journals for visited constructions only (ie. you need to dock to see it). For planned or newly started constructions, you can copy the materials list from another construction or use OCR on in-game list from System view (eg. with Win + Shift + T tool with copy as a table option). You can then paste the initial request with Constructions -> Paste Request command. This command can be used multiple times if needed._
+In current E:D game version, material list is available in journals for visited constructions only (ie. you need to dock to see it). For planned or newly started constructions, you can copy the materials list from another construction or use OCR on in-game list from System view (eg. with Win + Shift + T tool with copy as a table option). You can then paste the initial request with Constructions -> Paste Request command. This command can be used multiple times if needed.
 
 _HINT 3_
 
-If you wish to use Colonies management features, perform FSS scans of your colonies. It reveals extra info vs Nav Beacon/EDSM scan._
+If you wish to use Colonies management features, perform FSS scans of your colonies. It reveals extra info vs Nav Beacon/EDSM scan.
 
 _HINT 4_
 
