@@ -12,7 +12,7 @@ In Manage Markets window, you can:
 
 If you have not visited the depot just yet, and you still want to add it to a group, you can do this:
 - use OCR on in-game list from System view (eg. with Win + Shift + T tool with copy as a Table option) and paste the initial request with Constructions -> Paste Request command. This command can be used multiple times if needed (to append more OCRs).
-- use Constructions ->  Use Average Request command to apply average quantities
+- use Constructions -> Use Max. Request command to apply average quantities with 5% overhead
 - add a finished construction of the same type to a group 
 
 ## Creating Fleet Carrier Purchase/Buy Order
