@@ -50,6 +50,10 @@ Some advanced options can be customized in the **EDConstrDepot.ini** file.
 
 ## Hints
 
+_HINT 1: Material list is only available for visited constructions. For planned or newly started constructions, you can copy the materials list from another construction or System view list - eg. with Win + Shift + T tool as a table - and paste the initial request with Constructions - Paste Request command. This command can be used multiple times if needed._
+
+_HINT 2: Perform FSS scans of your colonies (it reveals extra info vs Nav Beacon/EDSM scan)._
+
 These options are either not available in menus or not active by default, but may greatly improve your experience:
 - option to **directly activate the app** with Quick Menu/Apps 
 ![image](https://github.com/user-attachments/assets/092f34e1-93c2-47b3-97e1-dfd6d8dac33a)
