@@ -51,15 +51,19 @@ Some advanced options can be customized in the **EDConstrDepot.ini** file.
 ## Hints
 
 _HINT 1_
+
 Markets and Colonies lists have many "hidden" double-click options. Eg. double-clicking in a Body column opens up a System Info window, double-clicking market star system name automatically filters the list to show all stations in this system._
  
 _HINT 2_
+
 In current E:D game version, material list is available in journals for visited constructions only (ie. you need to dock to see it). For planned or newly started constructions, you can copy the materials list from another construction or use OCR on in-game list from System view (eg. with Win + Shift + T tool with copy as a table option). You can then paste the initial request with Constructions -> Paste Request command. This command can be used multiple times if needed._
 
 _HINT 3_
+
 If you wish to use Colonies management features, perform FSS scans of your colonies. It reveals extra info vs Nav Beacon/EDSM scan._
 
 _HINT 4_
+
 These options are either not available in menus or not active by default, but may greatly improve your experience:
 - option to **directly activate the app** with Quick Menu/Apps 
 ![image](https://github.com/user-attachments/assets/092f34e1-93c2-47b3-97e1-dfd6d8dac33a)
