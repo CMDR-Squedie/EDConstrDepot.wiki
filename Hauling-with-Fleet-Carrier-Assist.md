@@ -8,7 +8,7 @@ You can group constructions by holding CTRL key and selecting them one by one in
 Alternatively, you can select **Active Constructions** command in Constructions menu (or open Manage Markets window and use filters of your choosing).
 In Manage Markets window, you can:
  - select several constructions with CTRL key (or using check marks after selecting Alternative Select Mode) and choose Constructions -> Create Group command in quick menu (right mouse button)
- - select single construction and add it to current group with Constructions -> Group Add / Remove command in quick menu
+ - select single construction and add it to current group with Constructions -> Group Add / Remove command in quick menu (Manage Markets or System Info window)
 
 _HINT: You can add finished constructions of the same type to a group if you don't want to visit a new construction depot just yet (or construction is planned). You may prefer to create an FC stock with 5% extra quantities based on historical data._
 
