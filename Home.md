@@ -50,7 +50,7 @@ Some advanced options can be customized in the **EDConstrDepot.ini** file.
 
 ## Hints
 
-_HINT 1: Material list is only available in journals for visited constructions. For planned or newly started constructions, you can copy the materials list from another construction or from System view list (eg. with Win + Shift + T tool with copy as a table option) - and paste the initial request with Constructions -> Paste Request command. This command can be used multiple times if needed._
+_HINT 1: In current E:D game version, material list is available in journals for visited constructions only (ie. you need to dock to see it). For planned or newly started constructions, you can copy the materials list from another construction or use OCR on in-game list from System view (eg. with Win + Shift + T tool with copy as a table option). You can then paste the initial request with Constructions -> Paste Request command. This command can be used multiple times if needed._
 
 _HINT 2: Perform FSS scans of your colonies, it reveals extra info vs Nav Beacon/EDSM scan._
 
