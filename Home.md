@@ -177,9 +177,16 @@ There are additional score modifiers:
 ## Compare Markets and Market History
 ![market_compare3](https://github.com/user-attachments/assets/14dde0ae-e30e-40d9-a03a-b72a10f4902b)
 
-- **Compare Markets** feature - select multiple markets or snapshots and compare them side by side
+You can select multiple markets or snapshots and compare them side by side, using Markets -> Compare Markets command in Manage Markets window quick menu.
+You can also quickly compare market with its snapshots using Markets -> Market History command.
+
+By default, market history entries (snapshots) are not created automatically. You can use AutoSnapshots option in settings to automatically create snapshots on market economy changes. It might be a good idea to manually create snapshots once in a while to see market changes from population increase.
+
+_Market History command is also available in System Info window._
+
+ 
 - the maximum number of markets compared is limited by screen width only
-- use pop-up menu in Manage All window to start comparison
+- use Markets -> Compare Markets pop-up menu commands in Manage All window to start comparison
 - double-click on market category to set comparison to this category only; double-click again to remove the filter
 - double click on commodity to select it and highlight on all markets in comparison
 - synchronise commodity lists in comparison by choosing Compare Selected / Compare All from popup-menu
@@ -187,7 +194,7 @@ There are additional score modifiers:
 
 ![image](https://github.com/user-attachments/assets/7eb2200c-f8b3-4d9a-9782-c25d06d00a44)
 - **Market Snapshots** - save selected market info/stock for later comparison (eg. to check what changed after strong/weak links were added)
-- snapshots  can be created/removed in Manage All window; multiple snapshots for one market are allowed
+- snapshots can be created/removed in Manage All window; multiple snapshots for one market are allowed
 
 ## Advanced Features (.ini file only)
 
