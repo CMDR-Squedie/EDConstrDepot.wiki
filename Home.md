@@ -97,6 +97,7 @@ Use Manage Colonies command in main menu to open colonies.
 - **Add Neighbours** (EDSM) command - fetch all systems within 15 Ly of selected origin system that are missing in Colonization Candidates list (ie. not visited recently)
 - manually add/remove colonization candidates to/from Colonies list (**Add System To Scan** command)
 - **Current Goals** and long-term **Objectives** for colonies
+- colonies with non-empty Current Goals may be highlighted on list if **HighlightGoals** option is used in Settings
 - Ignored column, Toggle Ignored command and Incl. Ignored filter for colonies
 - double-clicking in Distance column of Colonies window automatically puts the system on top of the list and sorts the list ascendingly
 - double-clicking in Factions column of Colonies window shows both abbreviated and full faction names
