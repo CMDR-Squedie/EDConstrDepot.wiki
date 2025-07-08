@@ -143,6 +143,7 @@ If the whole system has pristine reserves, use Resource Reserve command for main
 
 - **Economies** option in System info window to apply extra layer of information
 - **system-wide weak links** with separate figures for current, in-progress and planned stations
+- double-click on weak links info to filter station list accordingly
 - inherent **body economies** (including bonus)
 - **expected station economy** for ongoing and planned constructions
 - **Build Order** (sequence) for stations, for T2/T3 big station CP penalties, strong link assessment, port-to-port links and planning
