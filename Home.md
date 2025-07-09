@@ -196,7 +196,7 @@ By default, market history entries (snapshots) are not created automatically. Yo
 
 _Market History command is also available in System Info window._
 
- - use Markets -> Compare Markets (or Market History for single market) pop-up menu commands in Manage All window to start comparison
+- use Markets -> Compare Markets (or Market History for single market) pop-up menu commands in Manage All window to start comparison
 - the maximum number of markets compared is limited by screen width only
 - double-click on market category to set comparison to this category only; double-click again to remove the filter
 - double click on commodity to select it and highlight on all markets in comparison
