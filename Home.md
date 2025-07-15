@@ -172,9 +172,11 @@ If the whole system has pristine reserves, use Resource Reserve command for main
 ## Delivery Times
 
 ![image](https://github.com/user-attachments/assets/6347cda6-30b9-4cea-93ce-39a16ea4e01d)
-- **Delivery Time** information - activated in **Settings** with ShowDelTime option (_not active by default_)
+
+**Delivery Time** option lets you track dock-to-dock times for construction depots (including FC selected as simulated depot). Each depot is tracked separately.
+
+- activated in **Settings** with ShowDelTime option (_not active by default_)
 - displays time left, average dock-to-dock time (construction depot dock) and most recent time
-- tracks dock-to-dock times for construction depots (including FC selected as simulated depot); each depot tracked separately
 - average calculated from up to 6 recent runs; runs longer than 2x time of best run are ignored (treated as incident or AFK)
 - finished constructions show estimated construction time based on current ship capacity and average times from last 6 runs
 - **Reset Dock Times** command in **Deliveries** submenu starts a new estimate with just the most recent time included (automatically restored to all data when the app is restarted)
