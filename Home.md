@@ -6,7 +6,7 @@
 EDConstrDepot is a standalone application to assist you with colonization in Elite: Dangerous, working as a game overlay widget (it can also be run on separate machine, see Advanced Features). 
 The overlay feature only works in **Borderless/Windowed** mode in Elite.
 You need to dock to construction depot to start tracking (this is how player journals work as of now), so consider hauling Steel or other popular bulk quantity commodity already on your first visit.
-_HINT: You can copy materials list from System view list - eg. with Win + Shift + T tool as a table - and paste the initial request with Constructions -> Paste Request command. This command can be used multiple times if needed (eg. to append additional materials)._
+_HINT: For newly started constructions, you can copy materials list from System view list - eg. with Win + Shift + T tool as a table - and paste the initial request with Constructions -> Paste Request command. This command can be used multiple times if needed (eg. to append additional materials). You can also use maximum request for this construction type._
 
 To change font, transparency levels, click-through features, hide info you don't need or change other visuals, use the **Settings** command.
 
