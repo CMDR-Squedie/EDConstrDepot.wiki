@@ -10,7 +10,7 @@ _HINT: For newly started constructions, you can copy materials list from System 
 
 To change font, transparency levels, click-through features, hide info you don't need or change other visuals, use the **Settings** command.
 
-The most recent active construction depot is selected by default, regardless of the owner.
+The most recent active construction depot is selected by default, regardless of the architect/owner.
 Use the popup menu (right mouse button) to select specific construction depot, switch markets or use Fleet Carrier options.
 You can use **Construction Info** command to set construction type and enter your own short text about each construction.
 
