@@ -104,6 +104,21 @@ Use Manage Colonies command in main menu to open colonies.
 - double-clicking in Distance column of Colonies window automatically puts the system on top of the list and sorts the list ascendingly
 - double-clicking in Factions column of Colonies window shows both abbreviated and full faction names
 
+#### Colony Map
+
+![image](https://github.com/user-attachments/assets/3e36ec6c-8c63-47e0-ba89-0b75e479a74f)
+
+You can open the star map of your colonies with **2D Map** button in Colonies window.
+
+- choose your horizontal and vertical projection (default is XZ)
+- choose your star lanes style (links between major colonies under 30Ly from each other)
+- zoom in/out with the mouse wheel;  pan the map with left or middle mouse button pressed
+- click a system name to preview system picture (if assigned in System Picture or System Info window) 
+- double-click a system label to open the System Info
+- use quick menu to copy system name or apply **color highlight** to colony names with Map Key command
+- choose extra info layer in Info list (active/planned Constructions, major factions, large ports etc.)
+- use Task Group commands in Colonies window and Task Group map filter to create colony clusters if you colonize in separate regions of the galaxy
+
 #### System map pictures
 
 Capture and store **system map pictures** for your colonies or other systems.
