@@ -117,6 +117,8 @@ You can open the star map of your colonies with **2D Map** button in Colonies wi
 - double-click a system label to open the System Info
 - use quick menu to copy system name or apply **color highlight** to colony names with Map Key command
 - choose extra info layer in Info list (active/planned Constructions, major factions, large ports etc.)
+- special info layer **Colonization History** shows animated history of your colonies
+- animation starts from selected system (if any); use Space key to pause animation
 - use Task Group commands in Colonies window and Task Group map filter to create colony clusters if you colonize in separate regions of the galaxy
 
 #### System map pictures
