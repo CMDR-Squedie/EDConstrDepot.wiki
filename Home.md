@@ -108,10 +108,11 @@ Use Manage Colonies command in main menu to open colony list.
 
 ![image](https://github.com/user-attachments/assets/3e36ec6c-8c63-47e0-ba89-0b75e479a74f)
 
-You can open the star map of your colonies with **2D Map** button in Colonies window.
+You can open the star map of your colonies with **Colony Map** toolbar button or **2D Map** button in Colonies window.
 
 - choose your horizontal and vertical projection (default is XZ)
 - choose your star lanes style (links between major colonies under 30Ly from each other)
+- toggle on/off elevation markers (system vertical position against colonies middle Y plane)
 - zoom in/out with the mouse wheel;  pan the map with left or middle mouse button pressed
 - click a system name to preview system picture (if assigned in System Picture or System Info window) 
 - double-click a system label to open the System Info
