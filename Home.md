@@ -60,7 +60,7 @@ Markets and Colonies lists have many "hidden" double-click options. Eg. double-c
  
 _HINT 2_
 
-In current E:D game version, material list is available in journals for visited constructions only (ie. you need to dock to see it). For planned or newly started constructions, you can copy the materials list from another construction or use OCR on in-game list from System view (eg. with Win + Shift + T tool with copy as a table option). You can then paste the initial request with Constructions -> Paste Request command. This command can be used multiple times if needed.
+In current E:D game version, material list is available in journals for visited constructions only (ie. you need to dock to see it). For planned or newly started constructions, you can copy the materials list from another construction or use OCR on in-game list from System view (eg. with Win + Shift + T tool with copy as a table option). You can then paste the initial request with Constructions -> Paste Request command. This command can be used multiple times if needed. (Please note that you have to manually add a construction in System Info window first to use these features.)
 
 _HINT 3_
 
