@@ -1,6 +1,8 @@
 
 ![image](https://github.com/user-attachments/assets/25f10d93-ccad-499b-8e47-e6a07d63d84d)
 
+Lastest version to download: https://github.com/CMDR-Squedie/EDConstrDepot/releases/latest
+
 ## Introduction
 
 EDConstrDepot is a standalone application to assist you with colonization in Elite: Dangerous, working as a game overlay widget (it can also be run on separate machine, see Advanced Features). 
