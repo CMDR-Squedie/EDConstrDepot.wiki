@@ -130,6 +130,7 @@ You can open the star map of your colonies with **Colony Map** toolbar button or
 - Routes submenu in Colony Map quick menu: start, stop, store and delete routes
 - start route to have next system name automatically copied to clipboard after each jump
 - save favourite route for later quick selection
+- use 'Last Visited' map info layer to quickly create a route to update system data 
 
 ###### Colonization Mode
 
