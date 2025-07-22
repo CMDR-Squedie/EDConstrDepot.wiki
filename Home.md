@@ -48,7 +48,7 @@ Some advanced options can be customized in the **EDConstrDepot.ini** file.
 - add planned constructions and check how they influence the economies [details](https://github.com/CMDR-Squedie/EDConstrDepot/wiki#system-body-and-station-economies)
 - check bodies from system scan information, check inherent body economies 
 - check station economies, strong links and up-links, including planned stations
-- manage your colonies from 2D colony map with custom projections and info layers
+- manage your colonies from 2D colony map with custom projections and info layers [details](https://github.com/CMDR-Squedie/EDConstrDepot/wiki#colony-map)
 - task groups - group markets and depots by context (personal projects/location in galaxy etc.)
 
 
