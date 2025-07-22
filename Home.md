@@ -123,7 +123,16 @@ You can open the star map of your colonies with **Colony Map** toolbar button or
 - special info layer **Colonization History** shows animated history of your colonies
 - use Space key to pause animation; to start animation from specific system, select it first
 - use Task Group commands in Colonies window and Task Group map filter to create colony clusters if you colonize in separate regions of the galaxy
+
+###### Map routes and distances
+
 - measure distances and create routes: hold Shift when clicking systems in map
+- Routes submenu in Colony Map quick menu: start, stop, store and delete routes
+- start route to have next system name automatically copied to clipboard after each jump
+- save favourite route for later quick selection
+
+###### Colonization Mode
+
 - 'Colonization Mode' option for colony map to support expansion
 - all known systems within 15Ly of selected system are shown in this mode
 - thick line connects to nearest colony or col. target (2 hops max.),  yellow line - to unvisited or uncommented systems, gray line - to ignored systems
