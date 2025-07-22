@@ -124,7 +124,7 @@ You can open the star map of your colonies with **Colony Map** toolbar button or
 - use Space key to pause animation; to start animation from specific system, select it first
 - use Task Group commands in Colonies window and Task Group map filter to create colony clusters if you colonize in separate regions of the galaxy
 
-###### Map routes and distances
+###### Routes and distances
 
 - measure distances and create routes: hold Shift when clicking systems in map
 - Routes submenu in Colony Map quick menu: start, stop, store and delete routes
