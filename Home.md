@@ -127,6 +127,7 @@ You can open the star map of your colonies with **Colony Map** toolbar button or
 ###### Routes and distances
 
 - measure distances and create routes: hold Shift when clicking systems in map
+- click the system in route again to remove it from map route
 - Routes submenu in Colony Map quick menu: start, stop, store and delete routes
 - start route to have next system name automatically copied to clipboard after each jump
 - save favourite route for later quick selection
