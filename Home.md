@@ -184,10 +184,9 @@ Double-click system name in Colonies window to open System Info window.
 - Set Type quick menu command to quickly **set/change construction types** based on estimated haul
 - **Add Construction** quick menu command in System Info window
 - add missing constructions (for construction finished pre-Update 2 or otherwise missing from journal) - use **Quick Add** Orbital/Surface construction commands for selected body to skip entering exact data
-- add **planned constructions**
 - manually link constructions to markets (construction sites and final stations are different markets and are not linked in player journal)
 
-#### System, body and station economies
+#### Design Colony: system, body and station economies
 ![image](https://github.com/user-attachments/assets/974a7f66-cbeb-4956-b072-de8b947a6e3b)
 
 _HINT: Perform FSS scans of your colonies (it reveals extra info vs Nav Beacon/EDSM scan)._
@@ -197,7 +196,9 @@ Resources reserve (pristine/depleted etc.) in journals is only available for sel
 If the FSS/EDSM scan info shows otherwise, use Resource Reserve command for specific bodies to manually set the level. 
 If the whole system has pristine reserves, use Resource Reserve command for main star only._
 
-- **Economies** option in System info window to apply extra layer of information
+Select **Economies** option in System info window to apply extra layer of information before you start designing your colony and adding planned constructions.
+
+- select **Economies** option, add **planned constructions** and observe your stations' projected economies 
 - **system-wide weak links** with separate figures for current, in-progress and planned stations
 - double-click on weak links info to filter station list accordingly
 - inherent **body economies** (including bonus)
