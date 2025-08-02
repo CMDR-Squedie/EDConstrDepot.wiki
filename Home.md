@@ -116,6 +116,7 @@ Use Manage Colonies command in main menu or Colonies toolbar button to open colo
 Use **Totals** button in Colonies window or Colony Totals command in main menu to display your colonies summary.
 
 **Colonies Summary** includes: total score, base income, population, haul, stations, planets of interest.
+Double-click on planets of interest category item to display specific bodies in this category.
 
 #### Colony Map
 
