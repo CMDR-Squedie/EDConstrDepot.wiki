@@ -156,6 +156,8 @@ You can open the star map of your colonies with **Colony Map** toolbar button or
  _Note: there is a very low hourly EDSM limit for such queries; re-try later if prompted_
 
 
+## System Information
+
 #### System map pictures
 
 Capture and store **system map pictures** for your colonies or other systems.
@@ -164,7 +166,7 @@ Open the System Picture window by double-clicking in Pic. column in Colonies win
 
 Use Windows Snipping Tool (Win key +Shift + S) to quickly capture the system map and then paste the image in System Picture window (Ctrl + V or quick menu command).
 
-#### System and station information/statistics
+#### System statistics, body and station information
 
 _HINT: Perform FSS scans of your colonies (it reveals extra info vs Nav Beacon scan/EDSM scan)._
 
