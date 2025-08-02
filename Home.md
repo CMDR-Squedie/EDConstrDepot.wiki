@@ -93,7 +93,7 @@ key when in-game, no alt-tabbing needed (ScanMenuKey in Settings); holding Ctrl 
 
 _The list of claimed colonies is automatic based on journal files. For systems claimed pre-Update 3 (mid-April 2025) there is no colonization info in player logs. Select Other systems, find the system with Filters and enter Architect name to add to them to your colonies_
 
-Use Manage Colonies command in main menu to open colony list.
+Use Manage Colonies command in main menu or Colonies toolbar button to open colony list.
 
 - **Colonies** list includes Architect, alternative system name, last visit, population, factions, security, comments (eg. target expansion systems)
 - list of **colony candidates** and **colonisation targets**
@@ -107,6 +107,15 @@ Use Manage Colonies command in main menu to open colony list.
 - Ignored column, Toggle Ignored command and Incl. Ignored filter for colonies
 - double-clicking in Distance column of Colonies window automatically puts the system on top of the list and sorts the list ascendingly
 - double-clicking in Factions column of Colonies window shows both abbreviated and full faction names
+- filter/search for specific bodies using **Bodies** button in Colonies window or **Find Bodies** command in map quick menu
+- **Share** command for colonies: copies selected systems data to 'Shared' folder to send to a friend
+   _HINT: consider creating a separate copy of the app to view other people's data; putting other people's data directly in your 'colonies' and 'markets' folders may be unsafe - create backups if in doubt_
+
+#### Colony Summary
+
+Use **Totals** button in Colonies window or Colony Totals command in main menu to display your colonies summary.
+
+**Colonies Summary** includes: total score, base income, population, haul, stations, planets of interest.
 
 #### Colony Map
 
