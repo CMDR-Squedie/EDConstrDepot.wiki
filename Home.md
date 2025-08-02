@@ -189,9 +189,9 @@ Double-click system name in Colonies window to open System Info window.
 #### Colony Planning: system, body and station economies
 ![image](https://github.com/user-attachments/assets/974a7f66-cbeb-4956-b072-de8b947a6e3b)
 
-_HINT: Perform FSS scans of your colonies (it reveals extra info vs Nav Beacon/EDSM scan)._
+_HINT: Perform FSS scans of your colonies (it reveals extra info vs Nav Beacon/EDSM scan). Alternatively, you can manually add system features, as described below._
 
-_Geological/biological signals info (although visible in system map after Nav Beacon scan), is only available in player journal after full FSS scan or close range planetary scan. Perform the full FSS scan to get signals, or use EDSM scan and Signals command to enter them manually.
+_Geological/biological signals info (although visible in system map after Nav Beacon scan), is only available in player journal after full FSS scan or close range planetary scan. Perform the full FSS scan to get signals, or use EDSM Scan button and Signals quick menu commands to enter them manually.
 Resources reserve (pristine/depleted etc.) in journals is only available for selected bodies and may be inconsistent with the in-game map.
 If the FSS/EDSM scan info shows otherwise, use Resource Reserve command for specific bodies to manually set the level. 
 If the whole system has pristine reserves, use Resource Reserve command for main star only._
