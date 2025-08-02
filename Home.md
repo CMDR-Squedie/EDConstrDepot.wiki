@@ -198,6 +198,8 @@ If the whole system has pristine reserves, use Resource Reserve command for main
 
 Select **Economies** option in System info window to apply extra layer of information before you start designing your colony and adding planned constructions.
 
+NOTE: You can add planned constructions to any system and any body, not just your colonies.
+
 - select **Economies** option, add **planned constructions** and observe your stations' projected economies 
 - **system-wide weak links** with separate figures for current, in-progress and planned stations
 - double-click on weak links info to filter station list accordingly
