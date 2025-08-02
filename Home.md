@@ -186,7 +186,7 @@ Double-click system name in Colonies window to open System Info window.
 - add missing constructions (for construction finished pre-Update 2 or otherwise missing from journal) - use **Quick Add** Orbital/Surface construction commands for selected body to skip entering exact data
 - manually link constructions to markets (construction sites and final stations are different markets and are not linked in player journal)
 
-#### Design Colony: system, body and station economies
+#### Colony Planning: system, body and station economies
 ![image](https://github.com/user-attachments/assets/974a7f66-cbeb-4956-b072-de8b947a6e3b)
 
 _HINT: Perform FSS scans of your colonies (it reveals extra info vs Nav Beacon/EDSM scan)._
@@ -204,7 +204,7 @@ Select **Economies** option in System info window to apply extra layer of inform
 - inherent **body economies** (including bonus)
 - **expected station economy** for ongoing and planned constructions
 - **Build Order** (sequence) for stations, for T2/T3 big station CP penalties, strong link assessment, port-to-port links and planning
--  station layouts for selection (no practical use at the moment) 
+- station layouts for selection (no practical use at the moment) 
 - **Signals** and **Resource Reserve** commands to manually add biological/geological signals and resource level to system body
 - Set As Active command to set active construction depot from System Info window
 - **Construction Types** command in Constructions menu: browse data on all construction types and quickly add planned constructions to System Info window
