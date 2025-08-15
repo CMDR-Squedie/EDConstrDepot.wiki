@@ -229,9 +229,9 @@ NOTE: You can add planned constructions to any system and any body, not just you
 _HINT: Add primary port, vital industries and station service unlocks (eg. UC) as planned constructions before using the planner._
 
 You can manually design your colony by adding planned constructions and observing the construction points and the system stats as they change. 
-You can also use construction planner to fill in the gaps or get full construction plan.
+You can also use the construction planner to fill in the gaps or even get a full construction plan.
 You can open the construction planner with the **Colony Planner** command in System Info window quick menu.
-This can be used on any system, not just your current colonies.
+This can be used in any system, not just your current colonies.
 With Colony Planner you can:
  - check if you can build your planned constructions, if not - get hints what to build 
  - check how many big stations you can build in the system and what to build to get them
