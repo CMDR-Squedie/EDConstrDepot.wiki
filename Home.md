@@ -195,7 +195,7 @@ To enter body labelling mode, choose **Body Labels - Edit Mode** command (pictur
  - continue clicking - next label to place is shown right above the picture
  - use Save button to confirm, or Clear All quick menu command to restart
  - click body label to highlight its data in the list and display short info
- - when in Edit Mode, click a label and click in a new position to move the label 
+ - while in Edit Mode, click a label to select it and click again at a new position to move the label
 
 #### Colony Planning: system, body and station economies
 ![image](https://github.com/user-attachments/assets/974a7f66-cbeb-4956-b072-de8b947a6e3b)
