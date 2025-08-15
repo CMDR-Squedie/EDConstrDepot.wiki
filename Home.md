@@ -189,7 +189,8 @@ Double-click system name in Colonies window to open System Info window.
 #### Body Labels
 ![image](https://github.com/user-attachments/assets/0dbd8d94-9e9e-4a5b-87ad-5fc5ac49d01a)
 
-You can add body labels to current system picture. To enter body labelling mode, choose **Body Labels - Edit Mode** command (picture quick menu).
+You can add body labels to current system picture (System Info window only). 
+To enter body labelling mode, choose **Body Labels - Edit Mode** command (picture quick menu), and then:
  - click near a body to place its label, shift-click to undo
  - continue clicking - next label to place is shown right above the picture
  - use Save button to confirm, or Clear All quick menu command to restart
