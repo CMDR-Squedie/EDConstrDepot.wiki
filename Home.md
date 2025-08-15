@@ -211,6 +211,21 @@ NOTE: You can add planned constructions to any system and any body, not just you
 - Set As Active command to set active construction depot from System Info window
 - **Construction Types** command in Constructions menu: browse data on all construction types and quickly add planned constructions to System Info window
 
+#### Colony Planner
+![image](https://github.com/user-attachments/assets/fb817cbf-2a2e-4050-b399-2c0218a823d5)
+
+You can open construction planner with **Colony Planner** command in System Info window quick menu.
+This can be used on any system, not just your current colonies.
+With Colony Planner you can:
+ - check if you can build your planned constructions, if not - get hints what to build 
+ - check how many big stations you can build in the system and what to build to get them
+ - get suggestions how to achieve desired balance of system stats
+ - include/exclude specific economy influence
+ - double-click construction to see alternatives in Construction Types window
+ - use **Add To System** quick menu command to add construction to current system
+ - copy all sugestions to clipboard with Copy All quick menu command
+
+
 ## Delivery Times
 
 ![image](https://github.com/user-attachments/assets/6347cda6-30b9-4cea-93ce-39a16ea4e01d)
