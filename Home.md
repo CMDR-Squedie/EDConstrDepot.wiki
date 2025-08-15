@@ -156,7 +156,7 @@ You can open the star map of your colonies with **Colony Map** toolbar button or
  _Note: there is a very low hourly EDSM limit for such queries; re-try later if prompted_
 
 
-## System Information
+## Colony / System Information
 
 #### System map pictures
 
@@ -185,6 +185,16 @@ Double-click system name in Colonies window to open System Info window.
 - **Add Construction** quick menu command in System Info window
 - add missing constructions (for construction finished pre-Update 2 or otherwise missing from journal) - use **Quick Add** Orbital/Surface construction commands for selected body to skip entering exact data
 - manually link constructions to markets (construction sites and final stations are different markets and are not linked in player journal)
+
+#### Body Labels
+![image](https://github.com/user-attachments/assets/0dbd8d94-9e9e-4a5b-87ad-5fc5ac49d01a)
+
+You can add body labels to current system picture. To enter body labelling mode, choose **Body Labels - Edit Mode** command (picture quick menu).
+ - click near a body to place its label, shift-click to undo
+ - continue clicking - next label to place is shown right above the picture
+ - use Save button to confirm, or Clear All quick menu command to restart
+ - click body label to highlight its data in the list and display short info
+ - when in Edit Mode, click a label and click in a new position to move the label 
 
 #### Colony Planning: system, body and station economies
 ![image](https://github.com/user-attachments/assets/974a7f66-cbeb-4956-b072-de8b947a6e3b)
