@@ -281,7 +281,7 @@ There are additional score modifiers:
 ## Compare Markets and Market History
 ![market_compare3](https://github.com/user-attachments/assets/14dde0ae-e30e-40d9-a03a-b72a10f4902b)
 
-_IMPORTANT: Unfortunately, market information is NOT stored in player journals. No market data or historical information is available to this app before you started using it._
+_IMPORTANT: Unfortunately, market information is NOT stored in player journals. No commodity data is available to this app before you started using it._
 
 You can select multiple markets or snapshots and compare them side by side, using Markets -> Compare Markets command in Manage Markets window quick menu.
 You can also quickly compare market with its snapshots using Markets -> Market History command.
