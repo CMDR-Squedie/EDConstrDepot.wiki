@@ -44,6 +44,8 @@ If you prefer this method:
  - haul missing construction materials to FC, make transfers and see construction request fulfilled after each run
  - once the request is complete, turn off FC features by either deselecting FC in the menu or deselecting the Fullfill Request with Stock option and start hauling from your FC
 
+_Note: Using cargo transfers from FC to ship (instead of buying from FC market) is not recommended. It is much slower than buying from market. Also, FC market is the only way to consistently keep track of FC stocks._
+
 ## Fleet Carrier as Stock/Market
 
 Full Fleet Carrier stock is available in Manage Markets window (double click in FC Economies column to open).
