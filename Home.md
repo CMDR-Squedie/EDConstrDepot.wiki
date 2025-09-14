@@ -92,9 +92,9 @@ key when in-game, no alt-tabbing needed (ScanMenuKey in Settings); holding Ctrl 
 
 #### Colony List
 
-_The list of claimed colonies is automatic based on journal files. For systems claimed pre-Update 3 (mid-April 2025) there is no colonization info in player logs. Select Other systems, find the system with Filters and enter Architect name to add to them to your colonies_
 
 Use Manage Colonies command in main menu or Colonies toolbar button to open colony list.
+The list of your colonies and other visited systems is automatic and it is based on journal files. For systems claimed pre-Update 3 (mid-April 2025) there is no colonization info in player logs. To add them to your colonies, select Other systems, find the system using the Filters and enter Architect name by double-clicking in the Architect column._
 
 - **Colonies** list includes Architect, alternative system name, last visit, population, factions, security, comments (eg. target expansion systems)
 - list of **colony candidates** and **colonisation targets**
