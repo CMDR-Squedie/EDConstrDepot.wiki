@@ -47,7 +47,7 @@ Some advanced options can be customized in the **EDConstrDepot.ini** file.
 - manage your colonies, colony candidates and colonisation targets [details](https://github.com/CMDR-Squedie/EDConstrDepot/wiki#colonies)
 - attach system picture (in-game screenshot with Windows Snipping Tool)
 - check construction points, free construction slots and other system statistics
-- add planned constructions and check how they influence the economies [details](https://github.com/CMDR-Squedie/EDConstrDepot/wiki#system-body-and-station-economies)
+- add planned constructions and check how they influence the economies [details](https://github.com/CMDR-Squedie/EDConstrDepot/wiki#colony-planning-system-body-and-station-economies)
 - use construction planner to get hints on what to build to achieve what you need [details](https://github.com/CMDR-Squedie/EDConstrDepot/wiki#colony-planner)
 - check bodies from system scan information, check inherent body economies 
 - check station economies, strong links and up-links, including planned stations
