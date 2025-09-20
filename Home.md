@@ -177,7 +177,9 @@ Double-click system name in Colonies window to open System Info window.
 
 - **System Info** window with system picture, system scan data, system statistics, constructions and active markets
 - **system statistics** include separate figures for current, in-progress and planned constructions
-- free **constructions slots** info and control (total only) - double-click on figures to change initial slots
+- **constructions slots** info and control
+- if you just need to control the slots total, double-click construction slots label and enter current free slots
+- if you prefer to control all construction slots per body, double-click each body to enter construction slots, or use body labels to edit them (see Body Labels) 
 - **construction points** include current and simulated figures, with T2/T3 port penalties applied
 - system scan is based on player journal FSS Scan or Nav Beacon scan and can be suplemented or replaced with EDSM scan if needed
 - for system claimed pre-Update 2, visit the system and scan the Nav Beacon (preferable method), or use EDSM scan button
