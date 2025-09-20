@@ -191,11 +191,12 @@ Double-click system name in Colonies window to open System Info window.
 ![image](https://github.com/user-attachments/assets/0dbd8d94-9e9e-4a5b-87ad-5fc5ac49d01a)
 
 You can add body labels to current system picture (System Info window only). 
+Body labels improve readability of the system picture. When clicked, the labels give you info about specific body and let you quickly edit body construction slots.
 To enter body labelling mode, choose **Body Labels - Edit Mode** command (picture quick menu), and then:
  - click near a body to place its label, shift-click to undo
  - continue clicking - next label to place is shown right above the picture
  - use Save button to confirm, or Clear All quick menu command to restart
- - click body label to highlight its data in the list and display short info
+ - click body label to highlight its data in the list and display short info and construction slots editor
  - while in Edit Mode, click a label to select it and click again at a new position to move the label
 
 #### Colony Planning: system, body and station economies
