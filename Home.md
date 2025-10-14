@@ -310,3 +310,4 @@ _Market History command is also available in System Info window._
  - run the app on a PC tablet next to your main screen (old tablets with Win10 32-bit will do). You need to share your ED Saved Games folder for that and use **JournalDir** option to enter full UNC path.
  - if you are only interested in current constructions tracking, you can speed up application launch and/or skip long finished constructions, change the **JournalStart** options in the .ini file as shown in the template file.
  - if you copy system name in game's Galaxy Map, you can see your own comments about the system (if any); use **ScanClipboard** option to activate
+ - the app uses player journals as its main database; to significantly speed up the app launch, create journal backup in the app's Settings window, archive (zip and move to a save location) all your journal files from ED Saved Games folder, and put the backup files instead of original journal files
