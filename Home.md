@@ -59,7 +59,7 @@ Some advanced options can be customized in the **EDConstrDepot.ini** file.
 
 _HINT 1_
 
-Markets and Colonies lists have many "hidden" double-click options. Eg. double-clicking in a Body column opens up a System Info window, double-clicking market star system name automatically filters the list to show all stations in this system.
+Markets and Colonies lists have many "hidden" double-click options. Eg. double-click in a Body column to open up a System Info window,; double-click in a Dist (Ly) column to set the system as reference system for distance calculations.
  
 _HINT 2_
 
