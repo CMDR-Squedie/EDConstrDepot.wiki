@@ -1,5 +1,6 @@
 
-![image](https://github.com/user-attachments/assets/25f10d93-ccad-499b-8e47-e6a07d63d84d)
+![image](https://github.com/user-attachments/assets/0f025a1f-ea9e-43d9-87da-030ee610b775)
+
 
 Lastest version to download: https://github.com/CMDR-Squedie/EDConstrDepot/releases/latest
 
