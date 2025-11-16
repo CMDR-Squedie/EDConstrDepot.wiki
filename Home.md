@@ -89,8 +89,6 @@ key when in-game, no alt-tabbing needed (ScanMenuKey in Settings); holding Ctrl 
 
 ## Colonies
 
-![image](https://github.com/user-attachments/assets/53a54084-6825-4d02-ac36-fdbbad92be81)
-
 #### Colony List
 
 
@@ -121,8 +119,6 @@ Use **Totals** button in Colonies window or Colony Totals command in main menu t
 Double-click on planets of interest category item to display specific bodies in this category.
 
 #### Colony Map
-
-![image](https://github.com/user-attachments/assets/3e36ec6c-8c63-47e0-ba89-0b75e479a74f)
 
 You can open the star map of your colonies with **Colony Map** toolbar button or **2D Map** button in Colonies window.
 
@@ -191,7 +187,6 @@ Double-click system name in Colonies window to open System Info window.
 - manually link constructions to markets (construction sites and final stations are different markets and are not linked in player journal)
 
 #### Body Labels
-![image](https://github.com/user-attachments/assets/0dbd8d94-9e9e-4a5b-87ad-5fc5ac49d01a)
 
 You can add body labels to current system picture (System Info window only). 
 Body labels improve readability of the system picture. When clicked, the labels give you info about specific body and let you quickly edit body construction slots.
@@ -228,7 +223,6 @@ NOTE: You can add planned constructions to any system and any body, not just you
 - **Construction Types** command in Constructions menu: browse data on all construction types and quickly add planned constructions to System Info window
 
 #### Colony Planner
-![image](https://github.com/user-attachments/assets/fb817cbf-2a2e-4050-b399-2c0218a823d5)
 
 _HINT: Add primary port, vital industries and station service unlocks (eg. UC) as planned constructions before using the planner._
 
@@ -247,8 +241,6 @@ With Colony Planner you can:
 
 
 ## Delivery Times
-
-![image](https://github.com/user-attachments/assets/6347cda6-30b9-4cea-93ce-39a16ea4e01d)
 
 **Delivery Time** option lets you track dock-to-dock times for construction depots (including FC selected as simulated depot). Each depot is tracked separately.
 
@@ -301,7 +293,6 @@ _Market History command is also available in System Info window._
 - synchronise commodity lists in comparison by choosing Compare Selected / Compare All from popup-menu
 - display differences with Show Differences command in popup-menu
 
-![image](https://github.com/user-attachments/assets/7eb2200c-f8b3-4d9a-9782-c25d06d00a44)
 - **Market Snapshots** - save selected market info/stock for later comparison (eg. to check what changed after strong/weak links were added)
 - snapshots can be created/removed in Manage All window; multiple snapshots for one market are allowed
 
