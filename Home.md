@@ -274,7 +274,6 @@ There are additional score modifiers:
 - penalty for extra jumps there or back
 
 ## Compare Markets and Market History
-![market_compare3](https://github.com/user-attachments/assets/14dde0ae-e30e-40d9-a03a-b72a10f4902b)
 
 _IMPORTANT: Unfortunately, market information is NOT stored in player journals. No commodity data is available to this app before you started using it._
 
