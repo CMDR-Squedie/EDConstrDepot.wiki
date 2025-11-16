@@ -198,7 +198,6 @@ To enter body labelling mode, choose **Body Labels - Edit Mode** command (pictur
  - while in Edit Mode, click a label to select it and click again at a new position to move the label
 
 #### Colony Planning: system, body and station economies
-![image](https://github.com/user-attachments/assets/974a7f66-cbeb-4956-b072-de8b947a6e3b)
 
 _HINT: Perform FSS scans of your colonies (it reveals extra info vs Nav Beacon/EDSM scan). Alternatively, you can manually add system features, as described below._
 
