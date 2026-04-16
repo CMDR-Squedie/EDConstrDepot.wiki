@@ -15,7 +15,7 @@ _Markets are only updated if you actually visit them, merely docking is not suff
 The app uses local journal files only, so it is of limited use for team effort (ie. you get no updates from other commanders until you dock to FC/construction depot). The app scans all journals since Trailblazers update 2 launch, from all game accounts (alts) used on current Windows user account. 
 
 The app features a myriad of tools to assist you with colonization:
-- construction depot commodity/progress tracking; constructions grouping
+- track construction depot commodity/progress; group constructions 
 - commodity availablity at visited markets (including Fleet Carriers)
 - indicators for hauling under capacity or hauling more than required (for absent-minded people like myself :)
 - simulate Fleet Carrier Purchase orders as construction depot and sell offers as available cargo
@@ -23,7 +23,7 @@ The app features a myriad of tools to assist you with colonization:
 - list of visited markets, with their economies and commodities sold
 - track colony market history with snapshots (manual or automatic)
 - compare markets, or snapshots of same market (eg. after strong/weak links were added)
-- delivery time tracking; average dock-to-dock time and most recent time; delivery history with recent markets 
+- track delivery times; average dock-to-dock time and most recent time; delivery history with recent markets 
 - manage your colonies, colony candidates and colonization targets 
 - attach system picture and add body/construction slots info
 - check construction points, free construction slots and other system statistics
