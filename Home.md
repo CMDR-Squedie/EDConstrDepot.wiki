@@ -15,21 +15,23 @@ _Markets are only updated if you actually visit them, merely docking is not suff
 The app uses local journal files only, so it is of limited use for team effort (ie. you get no updates from other commanders until you dock to FC/construction depot). The app scans all journals since Trailblazers update 2 launch, from all game accounts (alts) used on current Windows user account. 
 
 The app features a myriad of tools to assist you with colonization:
-- construction depot commodity/progress tracking
+- construction depot commodity/progress tracking; constructions grouping
 - commodity availablity at visited markets (including Fleet Carriers)
 - indicators for hauling under capacity or hauling more than required (for absent-minded people like myself :)
 - simulate Fleet Carrier Purchase orders as construction depot and sell offers as available cargo
-- constructions groupin
 - best markets for current construction request
 - list of visited markets, with their economies and commodities sold
 - track colony market history with snapshots (manual or automatic)
 - compare markets, or snapshots of same market (eg. after strong/weak links were added)
-- delivery time left, average dock-to-dock time and most recent time; delivery history with recent markets 
-- manage your colonies, colony candidates and colonisation targets 
-- attach system picture (in-game screenshot with Windows Snipping Tool)
+- delivery time tracking; average dock-to-dock time and most recent time; delivery history with recent markets 
+- manage your colonies, colony candidates and colonization targets 
+- attach system picture and add body/construction slots info
 - check construction points, free construction slots and other system statistics
 - add planned constructions and check how they influence the economies 
+- use colony planner to check what to build
 - check bodies from system scan information, check inherent body economies 
 - check station economies, strong links and up-links, including planned stations
 - manage your colonies from 2D colony map with custom projections and info layers
-- task groups - group colonies by context (personal projects/region in galaxy etc.)
+- create routes to periodically update your colony data
+- create task groups - group colonies by context (personal projects/region in galaxy etc.)
+- use colony summary, dashboard and various charts to analyse your colonies
