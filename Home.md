@@ -38,3 +38,8 @@ The app features a myriad of tools to assist you with colonization:
 - create routes to periodically update your colony data
 - create task groups - group colonies by context (personal projects/region in galaxy etc.)
 - use colony summary, dashboard and various charts to analyse your colonies
+
+
+2D Map:
+<img width="758" height="480" alt="image" src="https://github.com/user-attachments/assets/de6e1ab5-a5d6-4ee9-ba27-990e5773ea70" />
+
