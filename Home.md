@@ -10,7 +10,7 @@ The overlay feature only works in **Borderless/Windowed** mode in Elite.
 
 The app uses local journal files only, so it is of limited use for team effort (ie. you get no updates from other commanders until you dock to FC/construction depot). The app scans all journals since Trailblazers update 2 launch, from all game accounts (alts) used on current Windows user account. 
 
-_IMPORTANT: Player journals lack the info on exact construction types placed in your systems. After you launch the app for the first time click 'All Constructions' on toolbar, then 'Select All' from context menu, and finally 'Match Construction Types'. The match is not perfect, but will get you started with other functions and the dashboard._
+_IMPORTANT: Player journals lack the info on exact construction types placed in your systems. After you launch the app for the first time, click 'All Constructions' on toolbar, then 'Select All' from context menu, and finally 'Constructions -> Match Construction Types'. The match is not perfect, but will get you started with other functions and the dashboard._
 
 _Also, your systems claimed pre-Trailblazers Update 2 (mid-April 2025) will not be immediately available in Colonies window (there is no colonization info in player journal prior to that Update) . To add these systems to your colonies, open Colonies window, select Other systems, find your colonies and enter/choose Architect for each of them. You will also need to manually add all constructions created before Update 2._
 
