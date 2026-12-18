@@ -35,13 +35,13 @@ The app features a myriad of tools to assist you with colonization:
 - use colony planner to check what to build
 - check bodies from system scan information, check inherent body economies 
 - check station economies, strong links and up-links, including planned stations
-- manage your colonies from 2D colony map with custom projections and info layers
+- manage your colonies from 2D or 3D colony map with custom projections and info layers
 - create routes to periodically update your colony data
-- create task groups - group colonies by context (personal projects/region in galaxy etc.)
+- create task groups - group colonies by context (personal projects/star clusters/regions in galaxy etc.)
 - use colony summary, dashboard and various charts to analyse your colonies
 
 
-Colony 2D Map, System Info, Dashboard: <br>
+Colony 2D and 3D Map, System Info, Dashboard: <br>
 <img width="800" src="https://github.com/user-attachments/assets/30ea4dd0-1186-4b1f-9f1e-991c3382361f" />
 <img width="800" src="https://github.com/user-attachments/assets/5f07d5a2-4e3b-4505-983c-33d5383ddb77" />
 <img width="800"  src="https://github.com/user-attachments/assets/4cb13e1d-b55b-4d76-833d-6840b738f705" />
