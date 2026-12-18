@@ -45,7 +45,7 @@ Colony 2D Map, System Info, Dashboard: <br>
 <img width="800" src="https://github.com/user-attachments/assets/30ea4dd0-1186-4b1f-9f1e-991c3382361f" />
 <img width="800" src="https://github.com/user-attachments/assets/5f07d5a2-4e3b-4505-983c-33d5383ddb77" />
 <img width="800"  src="https://github.com/user-attachments/assets/4cb13e1d-b55b-4d76-833d-6840b738f705" />
-<img width="800"  src="https://github.com/user-attachments/assets/42f498a7-de38-44be-8fa0-c544af581349" />
+<img width="800" src="https://github.com/user-attachments/assets/0b210c5d-d365-4e59-924a-f1badaaac67d" />
 
 
 
