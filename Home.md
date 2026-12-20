@@ -55,7 +55,7 @@ The following options are not directly available in menus, but may greatly impro
    
  - double-click overlay title bar to collapse the view (3 modes)
  - double-click a commodity in overlay list to search for this commodity (markets previously visited with the app running only)
-
+ - double-click on requested quantity in overlay list to prioritize the commodity ie. keep it at the top of the list and favor the markets that supply it
 
 Colony 2D and 3D Map, System Info, Dashboard: <br>
 <img width="800" src="https://github.com/user-attachments/assets/30ea4dd0-1186-4b1f-9f1e-991c3382361f" />
