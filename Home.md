@@ -44,7 +44,8 @@ The app features a myriad of tools to assist you with colonization:
 
 The following options are not directly available in menus, but may greatly improve your experience:
 
- - when in game, directly activate the app with Quick Menu/Apps key; holding Ctrl key opens up System Info
+ - when in game, directly activate the app with Quick Menu/Apps key 
+<img src="https://github.com/user-attachments/assets/264ed32d-8372-4312-8019-0de3c30dc032" />; holding Ctrl key opens up System Info
  - press Quick Menu/Apps key again to return to the game
  - when the overlay is active you can press:
    - ` to copy current depot system name to clipboard
