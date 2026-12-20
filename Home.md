@@ -41,6 +41,20 @@ The app features a myriad of tools to assist you with colonization:
 - use colony summary, dashboard and various charts to analyse your colonies
 
 
+The following options are not directly available in menus, but may greatly improve your experience:
+
+ - when in game, directly activate the app with Quick Menu/Apps key; holding Ctrl key opens up System Info
+ - press Quick Menu/Apps key again to return to the game
+ - when the overlay is active you can press:
+   - ` to copy current depot system name to clipboard
+   -  1,2,3 for to copy system names of suggested markets
+   - 9 to display goods required by your current missions
+   - 0 to toggle between cargo only/construction depot mode
+   
+ - double-click overlay title bar to collapse the view (3 modes)
+ - double-click a commodity in overlay list to search for this commodity (markets previously visited with the app running only)
+
+
 Colony 2D and 3D Map, System Info, Dashboard: <br>
 <img width="800" src="https://github.com/user-attachments/assets/30ea4dd0-1186-4b1f-9f1e-991c3382361f" />
 <img width="800" src="https://github.com/user-attachments/assets/5f07d5a2-4e3b-4505-983c-33d5383ddb77" />
