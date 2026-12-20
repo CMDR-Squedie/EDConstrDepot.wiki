@@ -6,8 +6,6 @@ Lastest version to download: https://github.com/CMDR-Squedie/EDConstrDepot/relea
 
 _(Available for English game client only.)_
 
-_(The app heavily depends on your game journal files. If you colonized a lot but have not kept your journal files, this greatly reduces usefulness of the app.)_
-
 EDConstrDepot is a standalone application to assist you with colonization in Elite: Dangerous, working as a game overlay widget. 
 The overlay feature only works in **Borderless/Windowed** mode in Elite.
 
@@ -15,7 +13,7 @@ The app uses local journal files only, so it is of limited use for team effort (
 
 _IMPORTANT: Player journals lack the info on exact construction types placed in your systems. After you launch the app for the first time, click 'All Constructions' on toolbar, then 'Select All' from context menu, and finally 'Constructions -> Match Construction Types'. Restart the app. The match is not perfect, but will get you started with other functions and the dashboard._
 
-_Also, your systems claimed pre-Trailblazers Update 2 (mid-April 2025) will not be immediately available in Colonies window (there is no colonization info in player journal prior to that Update) . To add these systems to your colonies, open Colonies window, select Other systems, find your colonies and enter/choose Architect for each of them. You will also need to manually add all constructions created before Update 2._
+_Also, your systems claimed pre-Trailblazers Update 2 (mid-April 2025) will not be immediately available in Colonies window (there is no colonization info in player journal prior to that Update) . To add these systems to your colonies, open Colonies window, select Other systems, find your colonies and enter/choose Architect for each of them. You will also need to manually add all constructions created before Update 2. This also applies if you colonized a lot after Update 2 but have not kept your journal files._
 
 _Markets are only updated if you actually visit them, merely docking is not sufficient._
 
